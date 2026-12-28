@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   quality:
-    uses: benvon/reusable-workflows/.github/workflows/go-quality.yml@f70796de0a6527dbed267a64835c3cc81b8144e0
+    uses: benvon/reusable-workflows/.github/workflows/go-quality.yml@162c32cc3f2e83edec546e9d08bb31751760a396
     with:
       quality_command: |
         make all
